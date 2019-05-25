@@ -8,6 +8,10 @@ Je kan bijvoorbeeld bij tinder snel en gemakkelijk swipen, je ziet een naam foto
 
 In het kort: Veel gelijke apps die met een abbonoments vorm geld verdienen. Verschil zit in het gebruik en de doelgroep, tinder voor vaak wat jonger publiek dat snel een app wilt gebruiken en lexa voor wat serieuzer daten.
 
+###Branding research
+Tinder heeft een unieke branding, ze laten de kleuren en icoontjes steeds terugkomen. Als je een match heb krijg je het vlammetje te zien als icoon, zo weet je gelijk dat je of een bericht of een nieuwe match hebt. Tinder is vooral bekend door het vlugge liken, je kan links swipen voor nee en rechts voor ja, op deze manier kan je onwijs snel door potentiele matches heen navigeren. Je ziet het profiel niet direct dus je kan al ja swipen op basis van naam, leeftijd en een afbeelding. 
+Bij lexa straalt de site juist rust uit en kan je wat meer de tijd nemen om nieuwe mensen te ontmoeten, dit zal voor een andere doelgroep beter aanslaan dan tinder. lexa organiseert ook evenementen waar je mensen kan ontmoeten, hele andere sfeer dus qua branding.
+
 ## 2 Define user intentions
 De user intentions zijn:
 * Een date vinden op basis van interesses .
@@ -30,14 +34,20 @@ Na het registeren is het belangrijk dat er een profiel aangemaakt wordt, zonder 
 Na het vinden van een ander persoon kan een gebruiker chatten met deze persoon en eventueel data uitwisselen wat uiteindelijk naar meer kan worden. 
 
 Opsomming mogelijke user actions:
-* 
+* Registreren & inloggen
+* Aanmaken/invullen profiel
+* Kunnen chatten (incl. foto's filmpjes).
+* Op basis van filters matches kunnen zoeken ( afstand, leeftijd, interesses).
 
 ## 5 Playful user interactions
 Een paar playful user interactions zijn;
--Favoriete nummer kiezen voor op je profiel.
--Muziekstijlen of festivals kiezen voor het matchen.
--Liken
--Poken
+* Favoriete nummer kiezen voor op je profiel (je jam).
+* Muziekstijlen of festivals kiezen voor het matchen.
+* Liken
+* Poken
+* Animaties sturen.
+* Laten zien welk nummer je nu beluisterd ( via spotify, soundcloud etc.).
+
 
 ## 6 User journeys 
 All the time:
@@ -51,11 +61,15 @@ All the time:
 ## 8 Job stories
 Wanneer ik mijn profiel aanmaak wil ik diverse details kunnen toevoegen zodat ik meer kans heb op een match met dezelfde interesses. 
 
-Wanneer ik op zoek ben naar een match wil ik kunnen filteren op afstand en/of relevantie om een goede match te kunnen vinden.
+Wanneer ik op zoek ben naar een match wil ik kunnen filteren op afstand en/of leeftijd om een goede match te kunnen vinden.
 
-Wanneer ik een match heb met iemand wil ik op de hoogte gesteld worden zodat ik een gesprek kan aangaan met diegene.
+Wanneer een match toch niet leuk blijkt te zijn wil ik deze kunnen blokkeren zodat ik geen contact meer heb met diegene.
+
+Wanneer ik een match heb met iemand wil ik op de hoogte gesteld worden d.m.v. een pop-up zodat ik een gesprek kan aangaan met diegene.
 
 Wanneer ik op zoek ben naar een match wil ik zoveel mogelijk details over die persoon kunnen lezen zodat ik goed kan bepalen of deze persoon bij mij past.
+
+Wanneer ik muziek luister wil ik delen wat ik luister op de app zodat matches kunnen zien wat ik op dat moment luister.
 
 ## Persona's
 ![Persona2 tech_Student](https://user-images.githubusercontent.com/43336468/56675328-20b30a00-66bc-11e9-9604-eb69971e4522.jpg)
