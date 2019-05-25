@@ -4,17 +4,33 @@ Welcome to the BlokTech wiki!
 ## 1 Competitor analysis
 Als je dating apps met elkaar vergelijkt zie je verschillende doelen en stijlen. Zo zijn er dating apps die heel diep ingaan op hoe mensen zijn en andere apps zijn juist wat vlotter in gebruik. 
 Over het algemeen hebben de dating apps één doel gemeen, dat is mensen koppelen.
-Je kan bijvoorbeeld bij tinder snel en gemakkelijk swipen, je ziet een naam foto en leeftijd and daarmee bepaal je of je interesse hebt, eventueel kan je nog een kleine beschrijving lezen. Je hebt ook websites als lexa of inner circle die wat serieuzer zijn dan tinder, vaak zijn wat serieuzere sites betaalt d.m.v een abonnement. Wat sommige sites missen is wat persoonlijks zoals favoriete muziek of games, dit zegt wat over mensen ipv leeftijd en dan een afbeelding. De huidige datingsites gebruiken over het algemeen een free en/of premium systeem, het premium systeem heeft meer functionaliteiten en levert meer matches op. Dit is dan ook het verdienmodel van de websites. Ze doen dit op slimme manieren waardoor mensen gelokt worden maandelijks geld te betalen.
+Je kan bijvoorbeeld bij tinder snel en gemakkelijk swipen, je ziet een naam foto en leeftijd and daarmee bepaal je of je interesse hebt, eventueel kan je nog een kleine beschrijving lezen (als die er überhaupt is). Je hebt ook websites als lexa of inner circle die wat serieuzer zijn dan tinder, vaak zijn wat serieuzere sites betaalt d.m.v een abonnement. Wat sommige sites missen is wat persoonlijke invulling zoals favoriete muziek of games, dit zegt wat over mensen i.p.v. leeftijd en dan een afbeelding. De huidige datingsites gebruiken over het algemeen een free en/of premium systeem, het premium systeem heeft meer functionaliteiten en levert meer matches op. Dit is dan ook het verdienmodel van de websites. Ze doen dit op slimme manieren waardoor mensen gelokt worden maandelijks geld te betalen.
+
+In het kort: Veel gelijke apps die met een abbonoments vorm geld verdienen. Verschil zit in het gebruik en de doelgroep, tinder voor vaak wat jonger publiek dat snel een app wilt gebruiken en lexa voor wat serieuzer daten.
+
 ## 2 Define user intentions
-De user intentions zijn looking for a date en looking for a long-term serious relationship. 
-Het hoofddoel is mensen koppelen en dat er een kans bestaat op een long-term serious relationship. 
+De user intentions zijn:
+* Een date vinden op basis van interesses .
+* Een vriendschap vinden.
+* (online) contact met mensen met dezelfde interesses.
+* Een relatie krijgen via de app.
 
 ## 3 User search
 De datingsite is voor mannen die vrouwen/mannen zoeken en voor vrouwen die mannen/vrouwen zoeken. Net zoals vele andere datingsites maakt het niet uit welk geslacht je bent en wat je zoekt, je bent dus vrij om te zoeken wat je wilt. 
+Dus:
+* Man zoekt vrouw
+* Man zoekt man
+* Vrouw zoekt man
+* Vrouw zoekt vrouw
+
+Maar mensen kunnen ook opzoek zijn naar vriendschappen, online contact of een groep mensen.
 
 ## 4 User actions
 Na het registeren is het belangrijk dat er een profiel aangemaakt wordt, zonder profiel kun je lastig matches vinden die bij de gebruiker passen. Na het vullen van het profiel kan er gezocht worden naar andere gebruikers, er zullen limieten op zitten hoeveel matches je kunt maken dus eventueel kan het account premium gemaakt worden voor volledige functionaliteiten.
 Na het vinden van een ander persoon kan een gebruiker chatten met deze persoon en eventueel data uitwisselen wat uiteindelijk naar meer kan worden. 
+
+Opsomming mogelijke user actions:
+* 
 
 ## 5 Playful user interactions
 Een paar playful user interactions zijn;
