@@ -1,4 +1,4 @@
-#Usability test
+# Usability test
 Om mijn opzet te testen zal een reeks aan opdrachten laten uitvoeren door mede klasgenoten en vrienden die overeenkomen met de doelgroep van de app. Tijdens dat zij deze taken uitvoeren zal ik kijken hoe dit verloopt, of er hinders zijn of juist goeie elementen. Op basis van deze testen kan ik mijn ontwerp itereren voor een betere UX.
 
 ## Voor de tester;
