@@ -8,7 +8,7 @@ Je kan bijvoorbeeld bij tinder snel en gemakkelijk swipen, je ziet een naam foto
 
 In het kort: Veel gelijke apps die met een abbonoments vorm geld verdienen. Verschil zit in het gebruik en de doelgroep, tinder voor vaak wat jonger publiek dat snel een app wilt gebruiken en lexa voor wat serieuzer daten.
 
-###Branding research
+### Branding research
 Tinder heeft een unieke branding, ze laten de kleuren en icoontjes steeds terugkomen. Als je een match heb krijg je het vlammetje te zien als icoon, zo weet je gelijk dat je of een bericht of een nieuwe match hebt. Tinder is vooral bekend door het vlugge liken, je kan links swipen voor nee en rechts voor ja, op deze manier kan je onwijs snel door potentiele matches heen navigeren. Je ziet het profiel niet direct dus je kan al ja swipen op basis van naam, leeftijd en een afbeelding. 
 Bij lexa straalt de site juist rust uit en kan je wat meer de tijd nemen om nieuwe mensen te ontmoeten, dit zal voor een andere doelgroep beter aanslaan dan tinder. lexa organiseert ook evenementen waar je mensen kan ontmoeten, hele andere sfeer dus qua branding.
 
