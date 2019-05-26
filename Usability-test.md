@@ -7,7 +7,7 @@ Nu dit gedaan is wordt het tijd je date te zoeken, kies een leuke date uit en li
 Ga naar je matches en stuur iemand een bericht, nu begint het. 
 Helaas blijkt het toch niks te worden, verwijderen deze persoon."
 
-## Uitkomst diverse testen met mede studenten en vrienden:
+### Uitkomst diverse testen met mede studenten en vrienden:
 * Niet duidelijk dat het home icoon naar matches zoeken navigeert (andere naam / icoon ).
 * Formulier mag beter ( duidelijker ) gemaakt worden en uitgebreider.
 * navigatie onderaan is fijn en layout is rustig (goed).
