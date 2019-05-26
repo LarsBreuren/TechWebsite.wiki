@@ -71,6 +71,14 @@ Wanneer ik op zoek ben naar een match wil ik zoveel mogelijk details over die pe
 
 Wanneer ik muziek luister wil ik delen wat ik luister op de app zodat matches kunnen zien wat ik op dat moment luister.
 
+### Requirements list
+* Invullen van eigen profiel met o.a standaard gegevens, profiel foto en een anthem (favoriet nummer).
+* Filters bij het zoeken van een match
+* Gebruikers kunnen blokkeren
+* Pop-ups
+* Details andere profielen bekijken
+* Delen huidige muziek
+
 ## Persona's
 ![Persona2 tech_Student](https://user-images.githubusercontent.com/43336468/56675328-20b30a00-66bc-11e9-9604-eb69971e4522.jpg)
 ![Persona tech](https://user-images.githubusercontent.com/43336468/56675329-214ba080-66bc-11e9-9148-e4674547d000.jpg)
