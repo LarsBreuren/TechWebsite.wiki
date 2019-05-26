@@ -13,3 +13,7 @@ VSCode heeft enorm veel nuttige of juist leuke extensions, hier een lijstje welk
 * HTML Boilerplate - Razendsnel standaard HTML opzetten, erg fijn.
 * Power Mode - Niks nuttigs, wel een heel gaaf effect!
 * Vscode-icons - Geeft mapjes icoontjes zodat je makkelijk kan zoeken wat je nodig hebt.
+
+# Linter
+
+Als linter gebruik ik dus ESLint omdat deze flexibel in gebruik is (settings kunnen makkelijk getoggled worden) en je kan de linter uitbreiden als je dat wenst. Zelf vind ik de output van de linter ook makkelijk begrijpbaar. De linter support ook es6 javascript wat fijn is aangezien ik dit het meest gebruik. ESLint is ook een snelle linter, dit heeft ook mijn voorkeur.
