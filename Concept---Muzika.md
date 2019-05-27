@@ -1,4 +1,4 @@
-# Thema
+# Thema Muzika
 Als thema van de datingwebsite heb ik gekozen voor muziek met als naam Muzika.
 Het doel van de website is mensen bijeen brengen die van dezelfde muziek genres houden.
 Je kan je profiel koppelen aan je spotify/soundcloud etc. om live te laten zien wat je luistert ( mits je dit wilt i.v.m. privacy) of aangeven wat je favoriete nummers zijn.
