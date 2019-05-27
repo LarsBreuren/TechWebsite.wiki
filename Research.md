@@ -86,4 +86,8 @@ Wanneer ik muziek luister wil ik delen wat ik luister op de app zodat matches ku
 ## 1e wireframes
 
 ![wireframes0 1](https://user-images.githubusercontent.com/43336468/56740698-b78dce00-6771-11e9-86c9-d059ed313091.jpg)
+![Wireframes](https://user-images.githubusercontent.com/43336468/58423598-caa7fc80-8095-11e9-963b-2ea1e73daa5f.jpg)
+
+## Sitemap 
+![sitemap](https://user-images.githubusercontent.com/43336468/58423592-c7ad0c00-8095-11e9-99ad-3c31e98d1bdb.jpg)
 
