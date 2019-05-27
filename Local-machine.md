@@ -17,3 +17,7 @@ VSCode heeft enorm veel nuttige of juist leuke extensions, hier een lijstje welk
 # Linter
 
 Als linter gebruik ik dus ESLint omdat deze flexibel in gebruik is (settings kunnen makkelijk getoggled worden) en je kan de linter uitbreiden als je dat wenst. Zelf vind ik de output van de linter ook makkelijk begrijpbaar. De linter support ook es6 javascript wat fijn is aangezien ik dit het meest gebruik. ESLint is ook een snelle linter, dit heeft ook mijn voorkeur.
+
+# Command prompt
+Ik heb mijn command prompt een authentieke Windows look gegeven. 
+Naast de kleuren heb ik de prompt zo ingesteld dat hij een opacity heeft waardoor je de programma's/files op de achtergrond kan zien tijdens het werken in de prompt.
